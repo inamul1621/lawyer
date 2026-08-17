@@ -1,0 +1,17 @@
+{
+  "appointments": [
+    {
+      "id": "AM-0C80C061",
+      "name": "Inamul Islam",
+      "phone": "6295956764",
+      "email": "islaminamul1604@gmail.com",
+      "date": "2026-08-20",
+      "area": "Family & Personal Law",
+      "note": "",
+      "status": "Confirmed",
+      "createdAt": "2026-08-17T18:17:42.505Z",
+      "updatedAt": "2026-08-17T18:20:03.373Z"
+    }
+  ],
+  "feedback": []
+}
